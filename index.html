@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - NextWave Agent</title>
+  <title>Privacy Policy - Next Wave Live Meet Agent</title>
   <style>
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -59,9 +59,12 @@
   </style>
 </head>
 <body>
-  <h1>Privacy Policy for the NextWave  Agent Extension</h1>
+  <h1>Privacy Policy for the Next Wave Live Meet Agent Extension</h1>
   
- 
+  <div class="meta">
+    <p><a href="http://go/gtm-meet-extension-privacy">go/gtm-meet-extension-privacy</a></p>
+    <p><em>Internal Only</em></p>
+  </div>
 
   <p>This internal Privacy Policy describes how the Next Wave Live Meet Agent browser extension handles authorization and consent.</p>
 
@@ -74,6 +77,9 @@
   <h2 id="info-collected">What we collect and do</h2>
   <p>The extension collects <strong>only</strong> the basic parameters required to log your authorization:</p>
   <ul>
+    <li><strong>Authentication:</strong> Verification of your identity via Google's internal authentication protocols (like OAuth) to grant access.</li>
+    <li><strong>Calendar Access:</strong> Accessed to verify meeting schedules, retrieve event details, and identify participants.</li>
+    <li><strong>Drive Access:</strong> Accessed to securely store meeting notes, transcripts, or other generated documents in your Google Account.</li>
     <li><strong>Meeting Consent Status:</strong> Whether you allowed access.</li>
     <li><strong>User Identity:</strong> The email address of participants who explicitly authorized the extension, used to verify permissions.</li>
     <li><strong>No Transcript Capture:</strong> The extension <strong>does not</strong> capture, listen to, or store meeting audio, transcripts, or video files.</li>
@@ -81,6 +87,17 @@
   </ul>
 
   <hr />
+
+  <h2 id="permissions">Extension Permissions Explained</h2>
+  <p>To function correctly, the extension requires the following browser permissions:</p>
+  <ul>
+    <li><strong>Storage:</strong> Used to store temporary session data and user preferences locally.</li>
+    <li><strong>Active Tab:</strong> Required to interact with and automate the Google Meet interface on your behalf.</li>
+    <li><strong>Identity:</strong> Used to automatically detect your signed-in <code>google.com</code> account for authorization checks.</li>
+    <li><strong>Cookies:</strong> Used to securely retrieve your session token for authenticating backend API requests.</li>
+  </ul>
+
+  <hr>
 
   <h2 id="use-data">How we use your data</h2>
   <p>The information collected by this extension is used <strong>solely</strong> to:</p>
@@ -95,9 +112,9 @@
   <h2 id="storage-retention">Data storage and retention</h2>
   <p>We deeply respect the sensitive nature of internal Google conversations.</p>
   <ul>
-    <li><strong>PII Protection:</strong> We protect your privacy by applying Data Loss Prevention (DLP) standards to remove personally identifiable information (PII) in the transcript that has been granted permission by user.</li>
+    <li><strong>PII Protection:</strong> We protect your privacy by applying Data Loss Prevention (DLP) standards to remove personally identifiable information (PII) from meeting data.</li>
     <li><strong>Secure Storage:</strong> All data is stored securely on internal Google servers.</li>
-    <li><strong>Temporary Retention:</strong> Raw Transcript Data is held for a <strong>maximum of three (3) days (72 hours)</strong>. It is automatically purged from our records after this period.</li>
+    <li><strong>Temporary Retention:</strong> Data is held for a <strong>maximum of three (3) days (72 hours)</strong>. It is automatically purged from our records after this period.</li>
   </ul>
 
   <hr />
@@ -105,6 +122,7 @@
   <h2 id="user-rights">User rights and data deletion</h2>
   <p>As an internal user, you have control over your data:</p>
   <ul>
+    <li><strong>Request Immediate Deletion:</strong> You do not have to wait for the 3-day automatic purge. You can request immediate deletion.</li>
     <li><strong>Revoke Access:</strong> You can uninstall the extension or revoke its permissions at any time.</li>
   </ul>
 
@@ -136,5 +154,6 @@
   <h2 id="contact">Contact us</h2>
   <p>If you have any questions or concerns about this internal Privacy Policy or wish to exercise your data rights, please reach out to our team:</p>
   <p><strong>Team Email:</strong> pace-bi-next-way-ai-agents@google.com</p>
+  <p><strong>Internal Documentation:</strong> google3/experimental/users/mutti/GTM-Intelligence-Platform-/README.md</p>
 </body>
 </html>
